@@ -7,3 +7,4 @@ docs/*
 !docs/REVIEW_NOTES.md
 !docs/CONTENT_GUIDE.md
 .vercel/
+.env*
