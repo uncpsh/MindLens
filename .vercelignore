@@ -1,0 +1,9 @@
+# Same exclusions as .gitignore: never upload these to Vercel
+.DS_Store
+.claude
+.git
+.vercel
+MindLens.docx
+/docs/*
+!/docs/REVIEW_NOTES.md
+!/docs/CONTENT_GUIDE.md

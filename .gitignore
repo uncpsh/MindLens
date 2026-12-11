@@ -6,3 +6,4 @@ docs/*
 # README links to these two guides, so they are kept
 !docs/REVIEW_NOTES.md
 !docs/CONTENT_GUIDE.md
+.vercel/
